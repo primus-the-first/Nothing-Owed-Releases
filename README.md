@@ -8,7 +8,7 @@ An Android app that turns your daily habits and goals into small quests. Each on
 - One thing done is enough for the day. A quiet day takes nothing away.
 - Reminders come at the time you pick, also without a network. Medicine can ask a second time.
 - Reminders bring a line in Ghanaian Pidgin, or your own pictures. You can switch that off.
-- Sign in with Google to keep your record online. Only your account can read it.
+- Sign in with Google to keep your record online.
 
 **So reminders come on time:** open Settings in the app and tap "Let them come on time" if it's there. Some phones hold apps back to save battery.
 
